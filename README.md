@@ -16,6 +16,23 @@ for running a company.
 
 > This repository is a showcase. The product source code is private.
 
+<p align="center">
+  <img src="images/tour.gif" alt="A short tour of Overa: task board, task page, Arabic view, payroll and team" width="100%">
+</p>
+
+## Inside the app
+
+Screens from a demo company. Every name, client and amount below is made up.
+
+| | |
+|---|---|
+| ![Task board](images/app-board.jpg) | ![Task page](images/app-task.jpg) |
+| **Task boards.** One board per client account, columns for each workflow stage, late and urgent at a glance. | **The task page.** Every field, the 14-stage workflow and its rules, autosave, and a read-only lock once a task is closed. |
+| ![All tasks](images/app-tasks.jpg) | ![Arabic](images/app-arabic.jpg) |
+| **All tasks.** Columns, sorting, export, and an Excel round trip for bulk edits. | **The same screen in Arabic.** The whole layout flips right to left. |
+| ![Payroll](images/app-payroll.jpg) | ![Team](images/app-team.jpg) |
+| **Payroll runs.** Each month shows its total and what is waiting for a reviewer. | **Team.** Every person's workload by stage, in one list. |
+
 ## What it does
 
 | | |
