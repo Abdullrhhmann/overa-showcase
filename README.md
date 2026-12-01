@@ -30,6 +30,14 @@ for running a company.
 Also inside: team chat, notices, custody of company assets, publishing schedules, finance and invoices,
 a client portal, reports, and a mobile app for iPhone and Android.
 
+## The sign-in page
+
+A new illustration and headline on every visit.
+
+| | |
+|---|---|
+| ![Overa sign-in](images/signin-1.png) | ![Overa sign-in](images/signin-2.png) |
+
 ## Architecture
 
 ```mermaid
